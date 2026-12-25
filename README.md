@@ -78,7 +78,7 @@ Product site for Jamanvar restaurant POS, with Playwright end-to-end and accessi
 <td width="50%" valign="top">
 
 ### 🛡️ [SurakshaSetu](https://github.com/daxp5448/SurakshaSetu)
-Public-safety platform: incident reporting, SOS alerts, safe routes, a community feed and a Gemini AI chatbot, plus an admin panel for dispatch and analytics.
+Public-safety platform: incident reporting, a community feed and a Gemini AI chatbot, plus an admin panel for dispatch and analytics. SOS and safe-route screens are prototypes.
 
 `FastAPI` `PostgreSQL` `MongoDB` `React` `Vite`
 
